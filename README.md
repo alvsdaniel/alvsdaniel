@@ -42,6 +42,11 @@ Cases e bastidores: [@navhubce](https://www.instagram.com/navhubce/)
   <img src="https://skillicons.dev/icons?i=java,python,c&theme=dark" />
 </p>
 
+## Projetos em destaque
+
+- **[Painel Smart](https://github.com/alvsdaniel/painel-smart)** · painel de gestão em produção para uma distribuidora: análise de vendas, compras e financeiro, precificador por XML de NF-e com proteção de margem, entregas com baixa no ERP e robô de atualização automática. PHP, MySQL e JavaScript.
+- **[Sistema de gerenciamento de animais](https://github.com/alvsdaniel/sistema-gerenciamento-animais)** · estudos de Programação Orientada a Objetos em Java.
+
 ## Formação
 
 - **Universidade Federal do Ceará (UFC)** · graduação em andamento
